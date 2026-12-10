@@ -23,6 +23,16 @@
 
 ---
 
+## Demo
+
+<p align="center">
+  <img src="docs/screenshot.png" alt="VoxNote: mic button, note editor and note library" width="880" />
+</p>
+
+Screenshot of the [live page](https://ankitavasudev.github.io/VoxNote/) before the
+first note. Recording needs a microphone and the Web Speech API, so there is no
+honest recorded GIF here — the app does nothing until you press the mic and speak.
+
 ## What it does
 
 Tap the mic, talk, and the transcript builds live in front of you. When you stop, the note is saved with a timestamp, word count and optional tags — searchable instantly, exportable as Markdown or JSON.
